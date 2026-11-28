@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" role="img" aria-labelledby="title description">
+  <title id="title">Celebration cake</title>
+  <desc id="description">A colorful two-tier birthday cake with candles and berries.</desc>
+  <rect width="360" height="360" rx="24" fill="#eaf4fb"/>
+  <ellipse cx="180" cy="307" rx="137" ry="24" fill="#d3dfe9"/>
+  <rect x="79" y="167" width="202" height="130" rx="18" fill="#fff3cc" stroke="#12355b" stroke-width="8"/>
+  <rect x="111" y="91" width="138" height="95" rx="16" fill="#fffaf0" stroke="#12355b" stroke-width="8"/>
+  <path d="M79 188c24 18 39-12 61 6 22 18 45-11 67 7 23 18 43-8 74 4v92H79z" fill="#ffc83d"/>
+  <path d="M111 112c17 15 31-9 48 5 19 15 34-8 51 5 17 12 29-5 39 3v61H111z" fill="#c2335a"/>
+  <g stroke="#12355b" stroke-width="7" stroke-linecap="round">
+    <path d="M144 91V52"/>
+    <path d="M180 91V43"/>
+    <path d="M216 91V52"/>
+  </g>
+  <g fill="#ffc83d" stroke="#12355b" stroke-width="5">
+    <path d="M144 52c-18-15 18-30 0-45-18 15 18 30 0 45z"/>
+    <path d="M180 43c-18-15 18-30 0-45-18 15 18 30 0 45z"/>
+    <path d="M216 52c-18-15 18-30 0-45-18 15 18 30 0 45z"/>
+  </g>
+  <g fill="#c2335a" stroke="#12355b" stroke-width="5">
+    <circle cx="126" cy="222" r="13"/>
+    <circle cx="180" cy="210" r="13"/>
+    <circle cx="234" cy="222" r="13"/>
+  </g>
+</svg>

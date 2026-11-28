@@ -50,6 +50,19 @@ a:hover { color: var(--berry); }
 
 img { max-width: 100%; height: auto; display: block; }
 
+.skip-link {
+  position: fixed;
+  left: 1rem;
+  top: -5rem;
+  z-index: 100;
+  background: var(--sun);
+  color: var(--navy-dark);
+  padding: .7rem 1rem;
+  border-radius: var(--radius);
+  font-weight: 800;
+}
+.skip-link:focus { top: 1rem; }
+
 /* ===== Header and navigation ===== */
 .site-header {
   background: var(--navy);
@@ -190,11 +203,43 @@ img { max-width: 100%; height: auto; display: block; }
 
 .panel ul { margin: 0; padding-left: 1.2rem; }
 
+.panel {
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.panel:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(11, 36, 65, .12);
+}
+
+.panel h3 {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+}
+
 .cake-photo {
   width: 100%;
   max-width: 360px;
   border-radius: var(--radius);
   border: 4px solid var(--sun);
+}
+
+.media-grid {
+  display: grid;
+  grid-template-columns: minmax(220px, 360px) minmax(280px, 1fr);
+  gap: 2rem;
+  align-items: start;
+  margin-top: 1.2rem;
+}
+
+.cake-figure {
+  margin: 0;
+}
+
+.cake-figure figcaption {
+  margin-top: .8rem;
+  color: var(--muted);
+  font-size: .95rem;
 }
 
 /* ===== Table ===== */
@@ -306,6 +351,11 @@ form button { margin-top: 1.2rem; }
 @media (max-width: 560px) {
   .hero { padding: 2.5rem 0; }
   .nav-links a { padding: .35rem .7rem; }
+  .nav-bar { justify-content: center; }
+  .brand { flex-basis: 100%; text-align: center; }
+  .nav-links { justify-content: center; }
+  .media-grid { grid-template-columns: 1fr; }
+  .cake-photo { margin: 0 auto; }
 }
 
 @media (prefers-reduced-motion: reduce) {

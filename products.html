@@ -10,9 +10,10 @@
 </head>
 
 <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
 
     <header class="site-header">
-        <div class="student-header">NULULE ANGEL</div>
+        <div class="student-header">NALULE ANGEL</div>
         <div class="nav-bar">
             <a class="brand" href="index.html">Angel Supermarket</a>
             <nav class="nav-links" aria-label="Main">
@@ -24,7 +25,7 @@
         </div>
     </header>
 
-    <main>
+    <main id="main-content">
         <section class="section">
             <div class="wrap">
                 <h1>Our products</h1>
@@ -96,13 +97,20 @@
         <section class="section">
             <div class="wrap">
                 <h2>Our cakes</h2>
-                <img class="cake-photo" src="cake.jpg" alt="A cake from Angel Supermarket" width="360" onerror="this.style.display='none'">
-                <h3 style="margin-top:2rem">Cake video</h3>
-                <div class="video">
-                    <video controls preload="metadata" title="Angel Supermarket cake video">
-                        <source src="baking.mp4" type="video/mp4">
-                        Your browser does not support the video tag.
-                    </video>
+                <div class="media-grid">
+                    <figure class="cake-figure">
+                        <img class="cake-photo" src="cake.svg" alt="Illustration of a celebration cake" width="360" height="360">
+                        <figcaption>Freshly made cakes for everyday moments and celebrations.</figcaption>
+                    </figure>
+                    <div>
+                        <h3>Cake video</h3>
+                        <div class="video">
+                            <video controls preload="metadata" title="Angel Supermarket cake video">
+                                <source src="baking.mp4" type="video/mp4">
+                                Your browser does not support the video tag.
+                            </video>
+                        </div>
+                    </div>
                 </div>
                 <div class="actions">
                     <a class="btn" href="contact.html">Order or ask a question</a>
