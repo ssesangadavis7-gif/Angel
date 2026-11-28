@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products | Angel Supermarket</title>
+    <meta name="description" content="Products and prices at Angel Supermarket in Kayunga: cakes, Daddies, plates and cups, buckets and cutlery.">
+    <link href="Angel.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="site-header">
+        <div class="student-header">NULULE ANGEL</div>
+        <div class="nav-bar">
+            <a class="brand" href="index.html">Angel Supermarket</a>
+            <nav class="nav-links" aria-label="Main">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="products.html" aria-current="page">Products</a>
+                <a href="contact.html">Contact us</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="section">
+            <div class="wrap">
+                <h1>Our products</h1>
+                <p class="lead">Quality goods at affordable prices.</p>
+
+                <div class="grid">
+                    <div class="panel">
+                        <h3>Fresh cakes and snacks</h3>
+                        <ul>
+                            <li>Cake</li>
+                            <li>Daddies</li>
+                        </ul>
+                    </div>
+                    <div class="panel">
+                        <h3>Plastic materials</h3>
+                        <ul>
+                            <li>Buckets</li>
+                            <li>Other household plastics</li>
+                        </ul>
+                    </div>
+                    <div class="panel">
+                        <h3>Plates, cups and cutlery</h3>
+                        <ul>
+                            <li>Plates</li>
+                            <li>Cups</li>
+                            <li>Cutlery</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Price list -->
+        <section class="section tint" id="prices">
+            <div class="wrap">
+                <div class="table-scroll">
+                    <table>
+                        <caption>Product list</caption>
+                        <thead>
+                            <tr>
+                                <th scope="col">Product</th>
+                                <th scope="col">Quantity</th>
+                                <th scope="col">Price</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Cake</td>
+                                <td>per kg</td>
+                                <td>UGX 5,000</td>
+                            </tr>
+                            <tr>
+                                <td>Daddies</td>
+                                <td>per packet</td>
+                                <td>UGX 2,000</td>
+                            </tr>
+                            <tr>
+                                <td>Plates and cups</td>
+                                <td>1</td>
+                                <td>UGX 2,000</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Cake photo and video -->
+        <section class="section">
+            <div class="wrap">
+                <h2>Our cakes</h2>
+                <img class="cake-photo" src="cake.jpg" alt="A cake from Angel Supermarket" width="360" onerror="this.style.display='none'">
+                <h3 style="margin-top:2rem">Cake video</h3>
+                <div class="video">
+                    <video controls preload="metadata" title="Angel Supermarket cake video">
+                        <source src="baking.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+                <div class="actions">
+                    <a class="btn" href="contact.html">Order or ask a question</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p class="student-footer">Reg No BAIT/26D/U/A0840</p>
+        <p>&copy; 2026 Angel Supermarket</p>
+        <p>Busaana Road, Kayunga Town Council, Kayunga District</p>
+    </footer>
+
+</body>
+
+</html>
